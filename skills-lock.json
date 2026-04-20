@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "migrating-dbt-core-to-fusion": {
+      "source": "dbt-labs/dbt-agent-skills",
+      "sourceType": "github",
+      "computedHash": "059f0562299ecc2eafe0c16fa291ad28fc1886890b66161be5f7830a6d34ecbc"
+    }
+  }
+}

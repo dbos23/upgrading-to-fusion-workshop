@@ -20,8 +20,8 @@ products as (
 
 joined as (
     select
-        -- This will BREAK when upgrading dbt_utils - surrogate_key() was replaced
-        {{ dbt_utils.surrogate_key(['oi.order_id', 'oi.product_id']) }} as order_item_key,
+        -- Updated to use generate_surrogate_key for Fusion compatibility
+        {{ dbt_utils.generate_surrogate_key(['oi.order_id', 'oi.product_id']) }} as order_item_key,
         
         oi.order_id,
         oi.product_id,
